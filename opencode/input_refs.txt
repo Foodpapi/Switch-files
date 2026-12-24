@@ -1,0 +1,41 @@
+00e714 refs=eab4 fields=+10
+01b430 refs=1b43c fields=+10
+01b5d8 refs=1b7f0 fields=+10
+01b8a0 refs=1bdc0,1be54,1bee8 fields=+10, +10, +10, +10, +10, +10
+021780 refs=21790 fields=-10, +0, -8
+021870 refs=21884,21984,21ac4 fields=+10, +30, +10, +48, +48, +10, +10, +30, +30, +30, +10, +30, +30, +30
+022940 refs=22be0 fields=+10
+04ece0 refs=4f208 fields=+10, +10
+04f660 refs=4f850 fields=+10, +10
+051b00 refs=51e1c fields=+10, +18, +18
+052510 refs=52544 fields=+10, +18, +18
+18e618 refs=18ec24 fields=+10, +10
+1faef0 refs=1fbbd4,1fbf14 fields=+10, +10
+206700 refs=206734,2067a0 fields=+10, +10
+206800 refs=206884,2068d4 fields=+10, +10
+208930 refs=2089f8,208a5c fields=+10, +10
+208c68 refs=208d64,208db4 fields=+10, +10
+208e00 refs=208e58,208eb0 fields=+10, +10
+209010 refs=209174,2091b8 fields=+10, +10
+20cc58 refs=20cde4,20ce34 fields=+10, +10
+2e1410 refs=2e1b10,2e1ba4,2e1c34,2e1c44 fields=+10, +10, +10, +10, +10, +10, +10, +10, +10
+2ec510 refs=2ec51c fields=+10, +10, +10, +10
+2ef1b0 refs=2ef1b0 fields=+10, +10
+2efe90 refs=2efe94 fields=+10, +10
+2eff90 refs=2eff9c fields=+10, +10
+2fa080 refs=2fa088 fields=+10, +10, +10, +10, +10, +10
+2fa520 refs=2fa528 fields=+10, +10
+2fa970 refs=2fa978 fields=+10, +10
+2ff7e0 refs=2ff7ec fields=+10, +10, +10, +10, +10, +10, +10, +10
+300660 refs=30066c fields=+10, +10
+3007d0 refs=3007dc fields=+10, +10
+300940 refs=30094c fields=+10, +10
+300ab0 refs=300abc fields=+10, +10
+300c20 refs=300c2c fields=+10, +10, +10, +10, +10, +10, +10, +10
+306aa0 refs=306aac fields=+10, +10, +10, +10
+30a750 refs=30a750 fields=+10, +10
+30e590 refs=30e59c fields=+10, +10
+30e630 refs=30e638 fields=+10, +10
+30e880 refs=30e88c fields=+10, +10, +10, +10, +10, +0, +10, +0, +10, +10
+30e940 refs=30e94c fields=+10, +10
+31cdd0 refs=31d24c,31d35c fields=+10, +10, +10, +10

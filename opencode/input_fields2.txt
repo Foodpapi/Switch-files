@@ -1,0 +1,259 @@
+00b020 fields=+10
+   00b60c +10 ldr w8, [x8, #0x10]
+00e714 fields=+10
+   00eac0 +10 ldr w8, [x8, #0x10]
+   00ee10 +10 ldr w8, [x8, #0x10]
+0124a0 fields=+10
+   012ecc +10 ldr w8, [x8, #0x10]
+01a030 fields=+10
+   01ab90 +10 ldr w8, [x22, #0x10]
+   01abb4 +10 ldr w8, [x22, #0x10]
+01b430 fields=+10
+   01b448 +10 ldr w8, [x8, #0x10]
+01b5d8 fields=+10
+   01b7fc +10 ldr w8, [x8, #0x10]
+01b8a0 fields=+10
+   01bbf8 +10 ldr w8, [x27, #0x10]
+   01bc54 +10 ldr w8, [x27, #0x10]
+   01bc70 +10 ldr w8, [x27, #0x10]
+   01bcc0 +10 ldr w8, [x27, #0x10]
+   01bce8 +10 ldr w8, [x27, #0x10]
+   01bdcc +10 ldr w8, [x24, #0x10]
+   01bde0 +10 ldr w8, [x24, #0x10]
+   01be60 +10 ldr w8, [x24, #0x10]
+   01be74 +10 ldr w8, [x24, #0x10]
+   01bef4 +10 ldr w8, [x24, #0x10]
+   01bf08 +10 ldr w8, [x24, #0x10]
+01c340 fields=+10
+   01c40c +10 ldr w8, [x24, #0x10]
+   01c420 +10 ldr w8, [x24, #0x10]
+021550 fields=-10,-8,+0
+   021580 -10 ldur x8, [x20, #-0x10]
+   0215a0 +0 ldr x8, [x22], #0x68
+   0215c0 -8 ldur x1, [x20, #-8]
+021780 fields=-10,-8,+0
+   0217a0 -10 ldur x8, [x20, #-0x10]
+   0217c0 +0 ldr x8, [x22], #0x68
+   0217e0 -8 ldur x1, [x20, #-8]
+021870 fields=+10,+30,+48
+   021894 +10 ldr w8, [x19, #0x10]
+   0218d4 +30 ldr x9, [x19, #0x30]
+   0218f8 +10 ldr w8, [x19, #0x10]
+   021904 +48 ldr x9, [x19, #0x48]
+   021920 +48 ldr x9, [x19, #0x48]
+   021938 +10 ldr w8, [x19, #0x10]
+   02199c +10 ldr w11, [x9, #0x10]
+   0219c0 +30 ldr x13, [x9, #0x30]
+   021a5c +30 ldr x12, [x9, #0x30]
+   021a74 +30 ldr x9, [x9, #0x30]
+   021adc +10 ldr w11, [x9, #0x10]
+   021b00 +30 ldr x13, [x9, #0x30]
+   021b9c +30 ldr x12, [x9, #0x30]
+   021bb4 +30 ldr x9, [x9, #0x30]
+022940 fields=+10
+   022bec +10 ldr w8, [x8, #0x10]
+0362d0 fields=+10
+   036878 +10 ldr w8, [x22, #0x10]
+   036894 +10 ldr w8, [x22, #0x10]
+03c700 fields=+10,+18
+   03c990 +10 ldr w9, [x19, #0x10]
+   03c99c +18 ldr x10, [x19, #0x18]
+04ece0 fields=+10
+   04f21c +10 ldr w8, [x22, #0x10]
+   04f23c +10 ldr w8, [x22, #0x10]
+04f660 fields=+10
+   04f85c +10 ldr w8, [x21, #0x10]
+   04f878 +10 ldr w8, [x21, #0x10]
+051b00 fields=+10,+18
+   051e88 +10 ldr w10, [x9, #0x10]
+   051e90 +18 ldr x10, [x9, #0x18]
+   051e9c +18 ldr x9, [x9, #0x18]
+052510 fields=+10,+18
+   0525b0 +10 ldr w9, [x8, #0x10]
+   0525b8 +18 ldr x9, [x8, #0x18]
+   0525c4 +18 ldr x8, [x8, #0x18]
+0618f0 fields=+10,+30,+48
+   061928 +10 ldr w8, [x19, #0x10]
+   061968 +30 ldr x9, [x19, #0x30]
+   06198c +10 ldr w8, [x19, #0x10]
+   061998 +48 ldr x9, [x19, #0x48]
+   0619b4 +48 ldr x9, [x19, #0x48]
+   0619cc +10 ldr w8, [x19, #0x10]
+073df0 fields=+10,+18,+30,+48,+60
+   073ee8 +10 ldr w8, [x20, #0x10]
+   073ef0 +48 ldr x8, [x20, #0x48]
+   073f10 +10 ldr w8, [x20, #0x10]
+   073f2c +18 ldr x9, [x20, #0x18]
+   073f30 +60 ldrb w10, [x20, #0x60]
+   073f40 +30 ldr x10, [x20, #0x30]
+   073f80 +18 ldr x9, [x20, #0x18]
+   073f84 +60 ldrb w10, [x20, #0x60]
+   073f94 +30 ldr x10, [x20, #0x30]
+   073fbc +10 ldr w8, [x20, #0x10]
+   073fdc +18 ldr x9, [x20, #0x18]
+   073fe0 +60 ldrb w10, [x20, #0x60]
+   073ff0 +30 ldr x10, [x20, #0x30]
+   074010 +10 ldr w8, [x20, #0x10]
+   074030 +18 ldr x9, [x20, #0x18]
+   074034 +60 ldrb w10, [x20, #0x60]
+   074044 +30 ldr x10, [x20, #0x30]
+   074064 +10 ldr w8, [x20, #0x10]
+   07408c +10 ldr w8, [x20, #0x10]
+   074098 +18 ldr x8, [x20, #0x18]
+   0740b4 +10 ldr w8, [x20, #0x10]
+   0740bc +18 ldr x8, [x20, #0x18]
+   0740d8 +10 ldr w8, [x20, #0x10]
+   0740e0 +18 ldr x8, [x20, #0x18]
+   0740fc +10 ldr w8, [x20, #0x10]
+   074104 +18 ldr x8, [x20, #0x18]
+   074120 +10 ldr w8, [x20, #0x10]
+   074128 +18 ldr x8, [x20, #0x18]
+   074144 +10 ldr w8, [x20, #0x10]
+   07414c +18 ldr x8, [x20, #0x18]
+18e618 fields=+10
+   18ec44 +10 ldr w8, [x23, #0x10]
+   18ec68 +10 ldr w8, [x23, #0x10]
+1faef0 fields=+10
+   1fb80c +10 ldr w8, [x21, #0x10]
+   1fb824 +10 ldr w8, [x21, #0x10]
+   1fb8b0 +10 ldr w8, [x19, #0x10]
+   1fb8c4 +10 ldr w8, [x19, #0x10]
+   1fbbe0 +10 ldr w8, [x20, #0x10]
+   1fbbfc +10 ldr w8, [x20, #0x10]
+   1fbf20 +10 ldr w8, [x20, #0x10]
+   1fbf3c +10 ldr w8, [x20, #0x10]
+206700 fields=+10
+   206740 +10 ldr w8, [x8, #0x10]
+   2067ac +10 ldr w8, [x8, #0x10]
+206800 fields=+10
+   206890 +10 ldr w8, [x8, #0x10]
+   2068e0 +10 ldr w8, [x8, #0x10]
+208930 fields=+10
+   208a04 +10 ldr w8, [x8, #0x10]
+   208a68 +10 ldr w8, [x8, #0x10]
+208c68 fields=+10
+   208d70 +10 ldr w8, [x8, #0x10]
+   208dc0 +10 ldr w8, [x8, #0x10]
+208e00 fields=+10
+   208e64 +10 ldr w8, [x8, #0x10]
+   208ebc +10 ldr w8, [x8, #0x10]
+209010 fields=+10
+   209180 +10 ldr w8, [x8, #0x10]
+   2091c4 +10 ldr w8, [x8, #0x10]
+20cc58 fields=+10
+   20cdf0 +10 ldr w8, [x8, #0x10]
+   20ce40 +10 ldr w8, [x8, #0x10]
+222e70 fields=+10
+   223ca4 +10 ldr w8, [x8, #0x10]
+   223ce8 +10 ldr w8, [x8, #0x10]
+22a630 fields=+10
+   22b518 +10 ldr w8, [x8, #0x10]
+   22b55c +10 ldr w8, [x8, #0x10]
+   22b5cc +10 ldr w8, [x8, #0x10]
+   22b61c +10 ldr w8, [x8, #0x10]
+2e1410 fields=+10
+   2e1b1c +10 ldr w8, [x21, #0x10]
+   2e1b50 +10 ldr w8, [x21, #0x10]
+   2e1b68 +10 ldr w8, [x21, #0x10]
+   2e1bb0 +10 ldr w8, [x21, #0x10]
+   2e1be4 +10 ldr w8, [x21, #0x10]
+   2e1bfc +10 ldr w8, [x21, #0x10]
+   2e1c50 +10 ldr w8, [x21, #0x10]
+   2e1c84 +10 ldr w8, [x21, #0x10]
+   2e1c9c +10 ldr w8, [x21, #0x10]
+2ec520 fields=+10
+   2ec528 +10 ldr w8, [x20, #0x10]
+   2ec544 +10 ldr w8, [x20, #0x10]
+   2ec664 +10 ldr w8, [x20, #0x10]
+   2ec684 +10 ldr w8, [x20, #0x10]
+2eca80 fields=+10
+   2ecaac +10 ldr w8, [x23, #0x10]
+   2ecad4 +10 ldr w8, [x23, #0x10]
+2ecc00 fields=+10
+   2ecc2c +10 ldr w8, [x23, #0x10]
+   2ecc54 +10 ldr w8, [x23, #0x10]
+   2ece74 +10 ldr w8, [x23, #0x10]
+   2ece90 +10 ldr w8, [x23, #0x10]
+   2ed164 +10 ldr w8, [x23, #0x10]
+   2ed180 +10 ldr w8, [x23, #0x10]
+2ed4c0 fields=+10
+   2ed4ec +10 ldr w8, [x23, #0x10]
+   2ed514 +10 ldr w8, [x23, #0x10]
+2ed570 fields=+10
+   2ed590 +10 ldr w8, [x23, #0x10]
+   2ed5b8 +10 ldr w8, [x23, #0x10]
+2ed6f0 fields=+10
+   2ed71c +10 ldr w8, [x20, #0x10]
+   2ed744 +10 ldr w8, [x20, #0x10]
+2ed930 fields=+10
+   2ed95c +10 ldr w8, [x21, #0x10]
+   2ed984 +10 ldr w8, [x21, #0x10]
+2ed9e0 fields=+10
+   2eda00 +10 ldr w8, [x21, #0x10]
+   2eda28 +10 ldr w8, [x21, #0x10]
+2edc30 fields=+10
+   2edc5c +10 ldr w8, [x23, #0x10]
+   2edc84 +10 ldr w8, [x23, #0x10]
+   2edddc +10 ldr w8, [x23, #0x10]
+   2eddfc +10 ldr w8, [x23, #0x10]
+2ef1b0 fields=+10
+   2ef1c0 +10 ldr w8, [x24, #0x10]
+   2ef1e0 +10 ldr w8, [x24, #0x10]
+2efe90 fields=+10
+   2efea4 +10 ldr w8, [x24, #0x10]
+   2efec4 +10 ldr w8, [x24, #0x10]
+2effa0 fields=+10
+   2effac +10 ldr w8, [x20, #0x10]
+   2effcc +10 ldr w8, [x20, #0x10]
+2f3e90 fields=+10
+   2f41b4 +10 ldr w8, [x24, #0x10]
+   2f41dc +10 ldr w8, [x24, #0x10]
+   2f434c +10 ldr w8, [x21, #0x10]
+   2f4374 +10 ldr w8, [x21, #0x10]
+   2f44fc +10 ldr w8, [x25, #0x10]
+   2f4514 +10 ldr w8, [x25, #0x10]
+   2f4cb4 +10 ldr w8, [x25, #0x10]
+   2f4ccc +10 ldr w8, [x25, #0x10]
+2f6f30 fields=+10
+   2f7760 +10 ldr w8, [x23, #0x10]
+   2f7778 +10 ldr w8, [x23, #0x10]
+   2f7984 +10 ldr w8, [x23, #0x10]
+   2f7998 +10 ldr w8, [x23, #0x10]
+2ff7f0 fields=+10
+   2ff814 +10 ldr w8, [x23, #0x10]
+   2ff83c +10 ldr w8, [x23, #0x10]
+   2ffb4c +10 ldr w8, [x23, #0x10]
+   2ffb68 +10 ldr w8, [x23, #0x10]
+   2ffd6c +10 ldr w8, [x23, #0x10]
+   2ffd88 +10 ldr w8, [x23, #0x10]
+   2fffa4 +10 ldr w8, [x23, #0x10]
+   2fffc4 +10 ldr w8, [x23, #0x10]
+300670 fields=+10
+   3006a4 +10 ldr w8, [x23, #0x10]
+   3006bc +10 ldr w8, [x23, #0x10]
+3007e0 fields=+10
+   300804 +10 ldr w8, [x23, #0x10]
+   30082c +10 ldr w8, [x23, #0x10]
+300950 fields=+10
+   300974 +10 ldr w8, [x23, #0x10]
+   30099c +10 ldr w8, [x23, #0x10]
+300ac0 fields=+10
+   300ae4 +10 ldr w8, [x23, #0x10]
+   300b0c +10 ldr w8, [x23, #0x10]
+300c30 fields=+0,+10
+   300c54 +10 ldr w8, [x23, #0x10]
+   300c7c +10 ldr w8, [x23, #0x10]
+   3012fc +10 ldr w8, [x23, #0x10]
+   301318 +10 ldr w8, [x23, #0x10]
+   3015ec +10 ldr w8, [x23, #0x10]
+   301608 +10 ldr w8, [x23, #0x10]
+   30198c +10 ldr w8, [x23, #0x10]
+   3019a8 +10 ldr w8, [x23, #0x10]
+   301bac +10 ldr w8, [x19, #0x10]
+   301bc8 +10 ldr w8, [x19, #0x10]
+   301da8 +0 ldr x23, [x19]
+31cdd0 fields=+10
+   31d25c +10 ldr w8, [x25, #0x10]
+   31d27c +10 ldr w8, [x25, #0x10]
+   31d36c +10 ldr w8, [x24, #0x10]
+   31d38c +10 ldr w8, [x24, #0x10]

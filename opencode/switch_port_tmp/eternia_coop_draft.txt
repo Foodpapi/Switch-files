@@ -1,0 +1,14 @@
+[Breeze beta128.10 Tales of Eternia Remastered TID: 010006E0230AC000 BID: <FILL_BUILD_ID>]
+
+[Player count 4 - GameNative input alloc A]
+04000000 000214BC 52800081
+20000000
+
+[Player count 4 - GameNative input alloc B]
+04000000 0002171C 52800081
+20000000
+
+[Latch helper player-1 only (no camera spin)]
+04000000 0006BF54 7100043F
+04000000 0006BF58 54001262
+20000000

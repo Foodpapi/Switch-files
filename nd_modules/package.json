@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@alexaltea/capstone-js": "^5.0.9",
+    "capstone": "^3.0.1"
+  }
+}

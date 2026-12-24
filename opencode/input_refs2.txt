@@ -1,0 +1,81 @@
+total ref sites 109
+(46584, 46592, 'ldr', 'x8, [x8, #0xff8]')
+(52976, 52984, 'ldr', 'x8, [x8, #0xff8]')
+(60084, 60088, 'ldr', 'x8, [x8, #0xff8]')
+(60752, 60764, 'ldr', 'x22, [x22, #0xff8]')
+(77336, 77344, 'ldr', 'x25, [x25, #0xff8]')
+(109424, 109436, 'ldr', 'x8, [x8, #0xff8]')
+(111676, 111680, 'ldr', 'x8, [x8, #0xff8]')
+(112624, 112628, 'ldr', 'x8, [x8, #0xff8]')
+(113592, 113600, 'ldr', 'x10, [x10, #0xff8]')
+(113696, 113704, 'ldr', 'x8, [x8, #0xff8]')
+functions 69
+FUNC 00b020 refs=b600
+FUNC 00ce90 refs=cef8
+FUNC 00e714 refs=eab8,ed5c
+FUNC 0124a0 refs=12e20
+FUNC 01a030 refs=1ab7c
+FUNC 01b430 refs=1b440
+FUNC 01b5d8 refs=1b7f4
+FUNC 01b8a0 refs=1bbc0,1bc28,1bdc4,1be58,1beec
+FUNC 01c340 refs=1c3a0
+FUNC 0213e0 refs=21400
+FUNC 021550 refs=21574
+FUNC 021650 refs=21660
+FUNC 021780 refs=21794
+FUNC 021870 refs=21888,21988,21ac8
+FUNC 022940 refs=22be4
+FUNC 022c60 refs=22c80
+FUNC 025860 refs=26b68
+FUNC 0305c0 refs=31e90
+FUNC 0362d0 refs=3686c
+FUNC 03c700 refs=3c978
+FUNC 03e6fc refs=3fe9c
+FUNC 04ece0 refs=4f20c
+FUNC 04f660 refs=4f854
+FUNC 051b00 refs=51e20
+FUNC 052510 refs=52548
+FUNC 0618f0 refs=61918
+FUNC 073df0 refs=73edc
+FUNC 18e618 refs=18ec28
+FUNC 1faef0 refs=1fb7fc,1fbbd8,1fbf18
+FUNC 206700 refs=206738,2067a4
+FUNC 206800 refs=206888,2068d8
+FUNC 208930 refs=2089fc,208a60
+FUNC 208c68 refs=208d68,208db8
+FUNC 208e00 refs=208e5c,208eb4
+FUNC 209010 refs=209178,2091bc
+FUNC 20cc58 refs=20cde8,20ce38
+FUNC 222e70 refs=223c9c,223ce0
+FUNC 22a630 refs=22b510,22b554,22b5c4,22b614
+FUNC 235920 refs=237858
+FUNC 243370 refs=2451c0
+FUNC 25c490 refs=25ee68
+FUNC 2e1410 refs=2e1b14,2e1ba8,2e1c38,2e1c48
+FUNC 2e87d8 refs=2e9f60
+FUNC 2ec520 refs=2ec520
+FUNC 2eca80 refs=2eca8c
+FUNC 2ecc00 refs=2ecc0c
+FUNC 2ed4c0 refs=2ed4cc
+FUNC 2ed570 refs=2ed570
+FUNC 2ed6f0 refs=2ed6fc
+FUNC 2ed930 refs=2ed93c
+FUNC 2ed9e0 refs=2ed9e0
+FUNC 2edc30 refs=2edc3c
+FUNC 2ef1b0 refs=2ef1b4
+FUNC 2efe90 refs=2efe98
+FUNC 2effa0 refs=2effa0
+FUNC 2f3e90 refs=2f4194,2f432c,2f44d0
+FUNC 2f6f30 refs=2f7734
+FUNC 2f8060 refs=2f9d00,2f9dcc,2f9ff0,2fa08c,2fa52c,2fa97c
+FUNC 2ff7f0 refs=2ff7f0
+FUNC 300670 refs=300670
+FUNC 3007e0 refs=3007e0
+FUNC 300950 refs=300950
+FUNC 300ac0 refs=300ac0
+FUNC 300c30 refs=300c30
+FUNC 3047b0 refs=306ab0
+FUNC 308590 refs=30a754,30a8ac,30ab30,30b360
+FUNC 30bc90 refs=30e5a0,30e63c,30e890,30e950
+FUNC 312560 refs=313f84,31417c,314cec,314e6c
+FUNC 31cdd0 refs=31d250,31d360

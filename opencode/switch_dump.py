@@ -4,6 +4,7 @@
 It only reads memory. The game freezes while this runs and resumes when it finishes.
 Usage:  python switch_dump.py 192.168.1.50      (your Switch's IP address)
 """
+import os
 import re
 import socket
 import sys
@@ -12,12 +13,15 @@ import zipfile
 PORT = 22225
 CHUNK = 0x3000          # the stub refuses reads of 16 KB or more
 OUTPUT = "eternia_dump.zip"
+PARTS = "eternia_parts"  # progress is kept here, so a second run carries on
 
 
 class Stub:
     def __init__(self, host, port=PORT):
         self.sock = socket.create_connection((host, port), timeout=30)
+        self.sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
         self.buf = b""
+        self.acks = True
 
     def _byte(self):
         if not self.buf:
@@ -38,7 +42,8 @@ class Stub:
             data += b
         self._byte()
         self._byte()
-        self.sock.sendall(b"+")
+        if self.acks:
+            self.sock.sendall(b"+")
         return data.decode("latin-1")
 
     def ask(self, command, stop_reply=False):
@@ -79,11 +84,14 @@ class Stub:
             start = int(more.group(1), 16)
 
     def read(self, address, length):
-        """Returns the bytes, or None if the stub can't read there."""
-        reply = self.ask("m%x,%x" % (address, length))
-        if len(reply) != length * 2:
-            return None
-        return bytes.fromhex(reply)
+        for _ in range(3):
+            reply = self.ask("m%x,%x" % (address, length))
+            if len(reply) == length * 2:
+                return bytes.fromhex(reply)
+        raise RuntimeError(
+            "the Switch stopped answering memory reads (it said %r at %x).\n"
+            "Your progress is saved. Close the game, start it again, load your save and run "
+            "the same command again." % (reply[:40], address))
 
 
 def regions_of(base, next_base, mappings):
@@ -99,26 +107,31 @@ def regions_of(base, next_base, mappings):
     return regions
 
 
-def dump_region(stub, start, end, label):
-    data, missing, shown = bytearray(), 0, -1
-    for address in range(start, end, CHUNK):
-        length = min(CHUNK, end - address)
-        block = stub.read(address, length)
-        if block is None:
-            block = bytes(length)
-            missing += length
-        data += block
-        percent = len(data) * 100 // (end - start)
-        if percent != shown:
-            print("\r  %s: %3d%% of %.1f MB" % (label, percent, (end - start) / 1048576), end="", flush=True)
-            shown = percent
+def dump_region(stub, start, end, path, label):
+    """Copies start..end into the file at path, continuing from what is already there."""
+    size = end - start
+    done = os.path.getsize(path) if os.path.exists(path) else 0
+    if done > size:
+        done = 0
+    shown = -1
+    with open(path, "r+b" if done else "wb") as part:
+        part.seek(done)
+        while done < size:
+            block = stub.read(start + done, min(CHUNK, size - done))
+            part.write(block)
+            done += len(block)
+            percent = done * 100 // size
+            if percent != shown:
+                print("\r  %s: %3d%% of %.1f MB" % (label, percent, size / 1048576), end="", flush=True)
+                shown = percent
     print()
-    return bytes(data), missing
 
 
-def run(host, port=PORT, output=OUTPUT):
+def run(host, port=PORT, output=OUTPUT, parts=PARTS):
     stub = Stub(host, port)
     stub.ask("!")
+    if stub.ask("QStartNoAckMode") == "OK":
+        stub.acks = False          # one less round trip per read
     games = [pid for pid, name in stub.processes() if name == "Application"]
     if not games:
         raise RuntimeError("no running game found. Start Tales of Eternia first, and don't close it.")
@@ -136,22 +149,30 @@ def run(host, port=PORT, output=OUTPUT):
         if not modules:
             raise RuntimeError("the game reported no code modules")
         mappings = stub.mappings()
-        notes = [info]
+        notes, files = [info], []
+        os.makedirs(parts, exist_ok=True)
+
+        # Only the game's own two modules matter, the battle engine first.
+        for wanted in ("GameNative", "GameAssembly"):
+            matches = [i for i, (_, name) in enumerate(modules) if wanted in name]
+            if not matches:
+                raise RuntimeError("didn't find %s in the game. Load your save first." % wanted)
+            index = matches[0]
+            base = modules[index][0]
+            next_base = modules[index + 1][0] if index + 1 < len(modules) else 1 << 64
+            regions = regions_of(base, next_base, mappings)
+            if not regions:
+                raise RuntimeError("couldn't map the memory of " + wanted)
+            for start, end, perm in regions:
+                entry = "%s_%08x_%s.bin" % (wanted, start - base, perm.replace("-", ""))
+                path = os.path.join(parts, entry)
+                dump_region(stub, start, end, path, "%s %s" % (wanted, perm))
+                files.append((path, entry))
+                notes.append("%s base=%x start=%x end=%x" % (entry, base, start, end))
 
         with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
-            for index, (base, name) in enumerate(modules):
-                # Nintendo's own loader and SDK aren't part of the game.
-                if re.search(r"rtld|nnSdk|(^|_)sdk", name, re.I):
-                    continue
-                next_base = modules[index + 1][0] if index + 1 < len(modules) else 1 << 64
-                safe = re.sub(r"[^A-Za-z0-9._-]", "_", name)
-                for start, end, perm in regions_of(base, next_base, mappings):
-                    entry = "%02d_%s_%010x_%s.bin" % (index, safe, start, perm.replace("-", ""))
-                    data, missing = dump_region(stub, start, end, "%s %s" % (safe, perm))
-                    archive.writestr(entry, data)
-                    notes.append("%s base=%x start=%x end=%x unreadable=%x" % (entry, base, start, end, missing))
-            if len(notes) == 1:
-                raise RuntimeError("found modules but couldn't map their memory")
+            for path, entry in files:
+                archive.write(path, entry)
             archive.writestr("info.txt", "\n".join(notes))
         print("\nDone. Attach this file in the chat: " + output)
     finally:

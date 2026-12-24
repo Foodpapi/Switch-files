@@ -1,0 +1,319 @@
+FUNC 00b020  (1 hits)
+   00b118 pad+960 ldr w8, [x8, #0x960]
+FUNC 00d6e0  (1 hits)
+   00d824 pad+964 ldr w9, [x9, #0x964]
+FUNC 020ed0  (1 hits)
+   020f0c pad+964 ldp w9, w8, [x8]
+FUNC 022cc0  (3 hits)
+   02304c pad+964 ldr w8, [x8, #0x964]
+   02352c pad+964 ldr w8, [x8, #0x964]
+   023758 pad+964 ldr w8, [x8, #0x964]
+FUNC 023840  (2 hits)
+   023880 pad+964 ldr w9, [x8, #0x964]
+   023b18 pad+964 ldr w8, [x8, #0x964]
+FUNC 023c48  (1 hits)
+   023d18 pad+964 ldr w8, [x8, #0x964]
+FUNC 02c784  (1 hits)
+   02c7a4 pad+964 ldp w20, w19, [x9]
+FUNC 02cdf0  (1 hits)
+   02d448 pad+964 ldr w9, [x9, #0x964]
+FUNC 0305c0  (1 hits)
+   0321ac pad+964 ldp w10, w9, [x9]
+FUNC 033ae0  (1 hits)
+   034cf8 pad+964 ldp w10, w9, [x9]
+FUNC 036970  (1 hits)
+   0369ac pad+964 ldp w26, w22, [x9]
+FUNC 036f20  (1 hits)
+   0370a0 pad+968 ldr w10, [x10, #0x968]
+FUNC 03c700  (1 hits)
+   03c974 pad+964 ldp w20, w8, [x8]
+FUNC 03e6fc  (1 hits)
+   04050c pad+964 ldp w21, w20, [x9]
+FUNC 04ece0  (1 hits)
+   04ed00 pad+961 ldrb w8, [x8, #0x961]
+FUNC 04f660  (1 hits)
+   04f680 pad+964 ldr w8, [x8, #0x964]
+FUNC 051b00  (1 hits)
+   051d98 pad+968 ldur w8, [x9, #7]
+FUNC 052c00  (1 hits)
+   052c24 pad+964 ldp w0, w1, [x8]
+FUNC 0618f0  (2 hits)
+   061b80 pad+964 ldr w8, [x8, #0x964]
+   061be4 pad+961 ldrb w8, [x8, #0x961]
+FUNC 0b5c90  (4 hits)
+   0b67d0 pad+968 ldr w8, [x9, #8]
+   0b69a8 pad+968 ldr w8, [x9, #8]
+   0b6b80 pad+968 ldr w8, [x9, #8]
+   0b6d58 pad+968 ldr w8, [x9, #8]
+FUNC 134880  (4 hits)
+   134ca4 pad+964 ldr w9, [x9, #0x964]
+   134cd4 pad+a0f ldrb w9, [x9, #0xa0f]
+   134ce0 pad+a10 ldrb w9, [x9, #0xa10]
+   134d30 pad+960 ldr w9, [x10, #0x960]
+FUNC 1939f0  (12 hits)
+   1940c4 pad+a17 ldrb w10, [x10, #0xa17]
+   1940d0 pad+a1f ldrb w10, [x10, #0xa1f]
+   194108 pad+a17 ldrb w10, [x10, #0xa17]
+   194114 pad+a1e ldrb w10, [x10, #0xa1e]
+   194190 pad+a1e ldrb w12, [x12, #0xa1e]
+   1941a4 pad+a17 ldrb w12, [x12, #0xa17]
+   1941b0 pad+a1e ldrb w12, [x12, #0xa1e]
+   1941dc pad+a10 ldrb w12, [x12, #0xa10]
+   1941e8 pad+a1f ldrb w12, [x12, #0xa1f]
+   1941fc pad+a17 ldrb w10, [x10, #0xa17]
+   194208 pad+a1f ldrb w10, [x10, #0xa1f]
+   19430c pad+964 ldp w9, w10, [x9]
+FUNC 195420  (4 hits)
+   195434 pad+a13 ldrb w8, [x8, #0xa13]
+   1954f4 pad+a16 ldrb w8, [x8, #0xa16]
+   195618 pad+a15 ldrb w8, [x8, #0xa15]
+   195758 pad+a14 ldrb w8, [x8, #0xa14]
+FUNC 1bccb4  (1 hits)
+   1bccd4 pad+964 ldp w19, w21, [x9]
+FUNC 1c1670  (1 hits)
+   1c16e0 pad+960 ldr w19, [x9]
+FUNC 1c8760  (1 hits)
+   1c8884 pad+968 ldr w9, [x8, #0x968]
+FUNC 1cb1f0  (1 hits)
+   1cc694 pad+960 ldr w24, [x8, #0x960]
+FUNC 1cd078  (1 hits)
+   1cd204 pad+a08 ldrb w9, [x9, #0xa08]
+FUNC 1e6e40  (1 hits)
+   1e6fc4 pad+964 ldr w9, [x9, #0x964]
+FUNC 1e7750  (1 hits)
+   1e79e8 pad+964 ldr w8, [x8, #0x964]
+FUNC 203b10  (1 hits)
+   20441c pad+968 ldr w11, [x8, #0x968]
+FUNC 205780  (1 hits)
+   205abc pad+968 ldr w8, [x8, #0x968]
+FUNC 2060f0  (2 hits)
+   2066b8 pad+a2b ldrb w8, [x8, #0xa2b]
+   2066d4 pad+a2a ldrb w10, [x10, #0xa2a]
+FUNC 206700  (4 hits)
+   206714 pad+a0c ldrb w8, [x8, #0xa0c]
+   206728 pad+a14 ldrb w8, [x8, #0xa14]
+   206780 pad+a0d ldrb w8, [x8, #0xa0d]
+   206794 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 206800  (6 hits)
+   206814 pad+a0c ldrb w8, [x8, #0xa0c]
+   206820 pad+a05 ldrb w8, [x8, #0xa05]
+   206830 pad+a0d ldrb w8, [x8, #0xa0d]
+   20683c pad+a06 ldrb w8, [x8, #0xa06]
+   206878 pad+a14 ldrb w8, [x8, #0xa14]
+   2068c8 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 206920  (6 hits)
+   20695c pad+960 ldr w9, [x8]
+   206974 pad+a06 ldrb w8, [x8, #0xa06]
+   2069ac pad+a05 ldrb w8, [x8, #0xa05]
+   2069d0 pad+a05 ldrb w8, [x8, #0xa05]
+   2069ec pad+a05 ldrb w8, [x8, #0xa05]
+   206aa4 pad+964 ldr w9, [x8, #0x964]
+FUNC 208930  (9 hits)
+   208940 pad+a2e ldrb w8, [x8, #0xa2e]
+   208954 pad+a0e ldrb w9, [x9, #0xa0e]
+   2089c4 pad+a0c ldrb w8, [x8, #0xa0c]
+   2089d8 pad+a2b ldrb w9, [x9, #0xa2b]
+   2089ec pad+a14 ldrb w8, [x8, #0xa14]
+   208a3c pad+a0d ldrb w8, [x8, #0xa0d]
+   208a50 pad+a15 ldrb w8, [x8, #0xa15]
+   208aa8 pad+a28 ldrb w8, [x8, #0xa28]
+   208adc pad+a2a ldrb w9, [x9, #0xa2a]
+FUNC 208c68  (8 hits)
+   208c7c pad+a0c ldrb w8, [x8, #0xa0c]
+   208c88 pad+a05 ldrb w8, [x8, #0xa05]
+   208c98 pad+a0d ldrb w8, [x8, #0xa0d]
+   208ca4 pad+a06 ldrb w8, [x8, #0xa06]
+   208d24 pad+a2b ldrb w9, [x9, #0xa2b]
+   208d38 pad+a2a ldrb w9, [x9, #0xa2a]
+   208d58 pad+a14 ldrb w8, [x8, #0xa14]
+   208da8 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 208e00  (5 hits)
+   208e1c pad+a2b ldrb w9, [x9, #0xa2b]
+   208e38 pad+a0c ldrb w8, [x8, #0xa0c]
+   208e4c pad+a14 ldrb w8, [x8, #0xa14]
+   208e90 pad+a0d ldrb w8, [x8, #0xa0d]
+   208ea4 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 209010  (8 hits)
+   20902c pad+a2b ldrb w9, [x9, #0xa2b]
+   20904c pad+a0c ldrb w8, [x8, #0xa0c]
+   209058 pad+a05 ldrb w8, [x8, #0xa05]
+   209068 pad+a0d ldrb w8, [x8, #0xa0d]
+   209074 pad+a06 ldrb w8, [x8, #0xa06]
+   2090f4 pad+a2a ldrb w8, [x8, #0xa2a]
+   209168 pad+a14 ldrb w8, [x8, #0xa14]
+   2091ac pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 209b50  (1 hits)
+   209bcc pad+a09 ldrb w12, [x12, #0xa09]
+FUNC 20c380  (1 hits)
+   20cc40 pad+a2b ldrb w9, [x9, #0xa2b]
+FUNC 20cc58  (7 hits)
+   20cd04 pad+a2a ldrb w8, [x8, #0xa2a]
+   20cd30 pad+a0c ldrb w8, [x8, #0xa0c]
+   20cd3c pad+a05 ldrb w8, [x8, #0xa05]
+   20cd4c pad+a0d ldrb w8, [x8, #0xa0d]
+   20cd58 pad+a06 ldrb w8, [x8, #0xa06]
+   20cdd8 pad+a14 ldrb w8, [x8, #0xa14]
+   20ce28 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 222e70  (8 hits)
+   223740 pad+a0c ldrb w8, [x8, #0xa0c]
+   22374c pad+a05 ldrb w8, [x8, #0xa05]
+   22375c pad+a0d ldrb w8, [x8, #0xa0d]
+   223768 pad+a06 ldrb w8, [x8, #0xa06]
+   2237e0 pad+a2b ldrb w9, [x9, #0xa2b]
+   2237f4 pad+a2a ldrb w9, [x9, #0xa2a]
+   223c8c pad+a14 ldrb w8, [x8, #0xa14]
+   223cd0 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 22a630  (12 hits)
+   22b4a8 pad+a0c ldrb w8, [x8, #0xa0c]
+   22b4b4 pad+a05 ldrb w8, [x8, #0xa05]
+   22b4c4 pad+a0d ldrb w8, [x8, #0xa0d]
+   22b4d0 pad+a06 ldrb w8, [x8, #0xa06]
+   22b500 pad+a14 ldrb w8, [x8, #0xa14]
+   22b544 pad+a15 ldrb w8, [x8, #0xa15]
+   22b59c pad+a0c ldrb w8, [x8, #0xa0c]
+   22b5a8 pad+a05 ldrb w8, [x8, #0xa05]
+   22b5b4 pad+a14 ldrb w8, [x8, #0xa14]
+   22b5ec pad+a0d ldrb w8, [x8, #0xa0d]
+   22b5f8 pad+a06 ldrb w8, [x8, #0xa06]
+   22b604 pad+a15 ldrb w8, [x8, #0xa15]
+FUNC 2331d0  (2 hits)
+   2331e0 pad+964 ldr w8, [x8, #0x964]
+   233234 pad+968 ldr w8, [x8, #0x968]
+FUNC 2351c0  (1 hits)
+   2351f8 pad+964 ldp w10, w9, [x9]
+FUNC 235920  (1 hits)
+   237950 pad+964 ldp w9, w8, [x8]
+FUNC 23aab0  (1 hits)
+   23e79c pad+a2b ldrb w8, [x8, #0xa2b]
+FUNC 23f5e0  (19 hits)
+   23f9b8 pad+964 ldp w10, w12, [x8, #4]
+   23ffd0 pad+a2b ldrb w8, [x8, #0xa2b]
+   23fff0 pad+a28 ldrb w8, [x8, #0xa28]
+   240098 pad+960 ldr w1, [x8, #0x960]
+   241b78 pad+a08 ldrb w8, [x8, #0xa08]
+   241d24 pad+a28 ldrb w8, [x8, #0xa28]
+   241d80 pad+a04 ldrb w8, [x8, #0xa04]
+   241d90 pad+a06 ldrb w8, [x8, #0xa06]
+   241dc8 pad+a05 ldrb w8, [x8, #0xa05]
+   241de0 pad+a1a ldrb w8, [x8, #0xa1a]
+   241df4 pad+a05 ldrb w8, [x8, #0xa05]
+   241e08 pad+a1a ldrb w8, [x8, #0xa1a]
+   241e18 pad+a05 ldrb w8, [x8, #0xa05]
+   241e24 pad+a1a ldrb w8, [x8, #0xa1a]
+   241e38 pad+a1a ldrb w8, [x8, #0xa1a]
+   241eb8 pad+a09 ldrb w10, [x13, #0xa09]
+   241fe4 pad+a26 ldrb w8, [x8, #0xa26]
+   242000 pad+a25 ldrb w8, [x8, #0xa25]
+   242100 pad+a09 ldrb w8, [x8, #0xa09]
+FUNC 243370  (1 hits)
+   2435a0 pad+950 ldr x11, [x11]
+FUNC 2452b0  (7 hits)
+   2452bc pad+95c ldrb w10, [x8, #0x95c]
+   2452d4 pad+964 ldp w8, w9, [x9]
+   2452e0 pad+95d ldrb w11, [x10, #0x95d]
+   245308 pad+958 str w9, [x8]
+   245320 pad+95d ldrb w9, [x8, #0x95d]
+   245334 pad+958 ldr w0, [x8]
+   2456d8 pad+9ec stur xzr, [x8, #0x8c]
+FUNC 245740  (1 hits)
+   245770 pad+960 ldr w0, [x8, #0x960]
+FUNC 245780  (2 hits)
+   2457c4 pad+980 ldur w10, [x12, #0xe]
+   245858 pad+960 ldr w12, [x11]
+FUNC 245980  (9 hits)
+   2459b0 pad+960 ldr w0, [x8, #0x960]
+   2459c4 pad+960 ldr w0, [x8, #0x960]
+   2459d4 pad+964 ldr w0, [x8, #0x964]
+   2459e4 pad+968 ldr w0, [x8, #0x968]
+   2459f4 pad+972 ldrb w0, [x8, #0x972]
+   245a04 pad+973 ldrb w0, [x8, #0x973]
+   245a1c pad+a04 ldrb w0, [x8, #0xa4]
+   245a3c pad+a24 ldrb w0, [x8, #0xc4]
+   245a5c pad+a44 ldrb w0, [x8, #0xe4]
+FUNC 255450  (1 hits)
+   255978 pad+964 ldr w10, [x8]
+FUNC 2598a0  (5 hits)
+   259db4 pad+a28 ldrb w8, [x8, #0xa28]
+   259f58 pad+964 ldr w8, [x8, #0x964]
+   25a06c pad+964 ldr w8, [x8, #0x964]
+   25a17c pad+964 ldr w10, [x10, #0x964]
+   25a448 pad+964 ldr w8, [x8, #0x964]
+FUNC 25fb50  (1 hits)
+   25fbcc pad+964 ldp w9, w8, [x8]
+FUNC 266d30  (1 hits)
+   266d90 pad+961 ldrb w8, [x9]
+FUNC 267670  (4 hits)
+   2678c4 pad+964 ldr w8, [x8, #0x964]
+   270114 pad+964 ldr w21, [x8, #0x964]
+   2701e8 pad+960 ldr w19, [x8, #0x960]
+   272608 pad+960 ldr w19, [x8, #0x960]
+FUNC 275df0  (1 hits)
+   275e54 pad+960 ldr w22, [x9, #0x960]
+FUNC 278ad0  (5 hits)
+   27c50c pad+964 ldr w19, [x8, #0x964]
+   27e2b8 pad+964 ldrb w9, [x9, #0x964]
+   27e60c pad+964 ldr w10, [x10, #0x964]
+   27ea18 pad+964 ldr w8, [x8, #0x964]
+   27f490 pad+964 ldrb w8, [x8, #0x964]
+FUNC 282cc0  (1 hits)
+   2837a4 pad+960 ldr w8, [x8, #0x960]
+FUNC 283da0  (1 hits)
+   284000 pad+964 ldrb w9, [x10, #0x964]
+FUNC 28de14  (1 hits)
+   28f4d8 pad+960 ldp w8, w9, [x10]
+FUNC 294e30  (1 hits)
+   294ed0 pad+964 ldrb w9, [x9, #0x964]
+FUNC 299950  (2 hits)
+   29a428 pad+964 ldr w8, [x8, #0x964]
+   29ebf0 pad+964 ldrb w8, [x8, #0x964]
+FUNC 2a0700  (1 hits)
+   2a2378 pad+960 ldp w9, w8, [x10]
+FUNC 2ab730  (1 hits)
+   2ab7d0 pad+964 ldr w9, [x9, #0x964]
+FUNC 2ade30  (1 hits)
+   2af548 pad+960 ldp w9, w8, [x10]
+FUNC 2b6800  (1 hits)
+   2b68a0 pad+964 ldrb w9, [x9, #0x964]
+FUNC 2c3470  (2 hits)
+   2c52bc pad+960 ldp w8, w9, [x10]
+   2c7600 pad+964 ldrb w8, [x8, #0x964]
+FUNC 2cb080  (1 hits)
+   2cb120 pad+964 ldr w9, [x9, #0x964]
+FUNC 2ce190  (1 hits)
+   2cefbc pad+960 ldp w10, w8, [x12]
+FUNC 2e6010  (2 hits)
+   2e69bc pad+964 ldr w8, [x8, #0x964]
+   2e7a44 pad+964 ldr w8, [x8, #0x964]
+FUNC 2f15c0  (1 hits)
+   2f15f4 pad+964 ldp w28, w26, [x8]
+FUNC 2f6650  (1 hits)
+   2f66b8 pad+964 ldp w25, w23, [x9]
+FUNC 2f7cc0  (1 hits)
+   2f7cf8 pad+964 ldp w19, w21, [x9]
+FUNC 2f8060  (1 hits)
+   2fba44 pad+964 ldp w25, w24, [x9]
+FUNC 2fc710  (1 hits)
+   30257c pad+964 ldp w19, w23, [x9]
+FUNC 3076e8  (1 hits)
+   307708 pad+964 ldp w22, w21, [x10]
+FUNC 30b484  (1 hits)
+   30b4ac pad+964 ldp w22, w21, [x9]
+FUNC 310954  (1 hits)
+   310974 pad+964 ldp w21, w19, [x9]
+FUNC 317e10  (1 hits)
+   3181ac pad+964 ldp w22, w21, [x8]
+FUNC 321430  (1 hits)
+   321500 pad+960 ldp w11, w10, [x10]
+FUNC 321630  (1 hits)
+   322144 pad+964 ldr w9, [x9, #0x964]
+FUNC 3229d0  (5 hits)
+   322c1c pad+964 ldr w9, [x9, #0x964]
+   322e14 pad+964 ldr w8, [x8, #0x964]
+   322e8c pad+968 ldr w9, [x8, #0x968]
+   32354c pad+964 ldr w9, [x9, #0x964]
+   323aac pad+964 ldr w19, [x9, #0x964]
+FUNC 327100  (2 hits)
+   3287b4 pad+9ec stur xzr, [x8, #0x8c]
+   3290f0 pad+964 ldr w8, [x8, #0x964]
+FUNC 32fce0  (1 hits)
+   32fd1c pad+964 ldp w9, w8, [x8]

@@ -1,0 +1,248 @@
+FUNC 00b020 refs=1
+   00b118 +960 ldr w8, [x8, #0x960]
+FUNC 00d6e0 refs=1
+   00d824 +964 ldr w9, [x9, #0x964]
+FUNC 022cc0 refs=3
+   02304c +964 ldr w8, [x8, #0x964]
+   02352c +964 ldr w8, [x8, #0x964]
+   023758 +964 ldr w8, [x8, #0x964]
+FUNC 023840 refs=2
+   023880 +964 ldr w9, [x8, #0x964]
+   023b18 +964 ldr w8, [x8, #0x964]
+FUNC 023c48 refs=1
+   023d18 +964 ldr w8, [x8, #0x964]
+FUNC 02cdf0 refs=1
+   02d448 +964 ldr w9, [x9, #0x964]
+FUNC 036f20 refs=1
+   0370a0 +968 ldr w10, [x10, #0x968]
+FUNC 04ece0 refs=1
+   04ed00 +961 ldrb w8, [x8, #0x961]
+FUNC 04f660 refs=1
+   04f680 +964 ldr w8, [x8, #0x964]
+FUNC 0618f0 refs=2
+   061b80 +964 ldr w8, [x8, #0x964]
+   061be4 +961 ldrb w8, [x8, #0x961]
+FUNC 134880 refs=4
+   134ca4 +964 ldr w9, [x9, #0x964]
+   134cd4 +a0f ldrb w9, [x9, #0xa0f]
+   134ce0 +a10 ldrb w9, [x9, #0xa10]
+   134d30 +960 ldr w9, [x10, #0x960]
+FUNC 1939f0 refs=11
+   1940c4 +a17 ldrb w10, [x10, #0xa17]
+   1940d0 +a1f ldrb w10, [x10, #0xa1f]
+   194108 +a17 ldrb w10, [x10, #0xa17]
+   194114 +a1e ldrb w10, [x10, #0xa1e]
+   194190 +a1e ldrb w12, [x12, #0xa1e]
+   1941a4 +a17 ldrb w12, [x12, #0xa17]
+   1941b0 +a1e ldrb w12, [x12, #0xa1e]
+   1941dc +a10 ldrb w12, [x12, #0xa10]
+   1941e8 +a1f ldrb w12, [x12, #0xa1f]
+   1941fc +a17 ldrb w10, [x10, #0xa17]
+   194208 +a1f ldrb w10, [x10, #0xa1f]
+FUNC 195420 refs=8
+   195434 +a13 ldrb w8, [x8, #0xa13]
+   1954f4 +a16 ldrb w8, [x8, #0xa16]
+   195618 +a15 ldrb w8, [x8, #0xa15]
+   195758 +a14 ldrb w8, [x8, #0xa14]
+   195804 +a44 ldrb w11, [x9, #0xa44]
+   195820 +a47 ldrb w10, [x10, #0xa47]
+   1958f4 +a46 ldrb w11, [x11, #0xa46]
+   1959ac +a45 ldrb w11, [x11, #0xa45]
+FUNC 1c8760 refs=1
+   1c8884 +968 ldr w9, [x8, #0x968]
+FUNC 1cb1f0 refs=1
+   1cc694 +960 ldr w24, [x8, #0x960]
+FUNC 1cd078 refs=1
+   1cd204 +a08 ldrb w9, [x9, #0xa08]
+FUNC 1e6e40 refs=1
+   1e6fc4 +964 ldr w9, [x9, #0x964]
+FUNC 1e7750 refs=1
+   1e79e8 +964 ldr w8, [x8, #0x964]
+FUNC 203b10 refs=1
+   20441c +968 ldr w11, [x8, #0x968]
+FUNC 205780 refs=1
+   205abc +968 ldr w8, [x8, #0x968]
+FUNC 2060f0 refs=2
+   2066b8 +a2b ldrb w8, [x8, #0xa2b]
+   2066d4 +a2a ldrb w10, [x10, #0xa2a]
+FUNC 206700 refs=4
+   206714 +a0c ldrb w8, [x8, #0xa0c]
+   206728 +a14 ldrb w8, [x8, #0xa14]
+   206780 +a0d ldrb w8, [x8, #0xa0d]
+   206794 +a15 ldrb w8, [x8, #0xa15]
+FUNC 206800 refs=6
+   206814 +a0c ldrb w8, [x8, #0xa0c]
+   206820 +a05 ldrb w8, [x8, #0xa05]
+   206830 +a0d ldrb w8, [x8, #0xa0d]
+   20683c +a06 ldrb w8, [x8, #0xa06]
+   206878 +a14 ldrb w8, [x8, #0xa14]
+   2068c8 +a15 ldrb w8, [x8, #0xa15]
+FUNC 206920 refs=6
+   206974 +a06 ldrb w8, [x8, #0xa06]
+   206974 +a06 ldrb w8, [x8, #0xa06]
+   2069ac +a05 ldrb w8, [x8, #0xa05]
+   2069d0 +a05 ldrb w8, [x8, #0xa05]
+   2069ec +a05 ldrb w8, [x8, #0xa05]
+   206aa4 +964 ldr w9, [x8, #0x964]
+FUNC 208930 refs=9
+   208940 +a2e ldrb w8, [x8, #0xa2e]
+   208954 +a0e ldrb w9, [x9, #0xa0e]
+   2089c4 +a0c ldrb w8, [x8, #0xa0c]
+   2089d8 +a2b ldrb w9, [x9, #0xa2b]
+   2089ec +a14 ldrb w8, [x8, #0xa14]
+   208a3c +a0d ldrb w8, [x8, #0xa0d]
+   208a50 +a15 ldrb w8, [x8, #0xa15]
+   208aa8 +a28 ldrb w8, [x8, #0xa28]
+   208adc +a2a ldrb w9, [x9, #0xa2a]
+FUNC 208c68 refs=8
+   208c7c +a0c ldrb w8, [x8, #0xa0c]
+   208c88 +a05 ldrb w8, [x8, #0xa05]
+   208c98 +a0d ldrb w8, [x8, #0xa0d]
+   208ca4 +a06 ldrb w8, [x8, #0xa06]
+   208d24 +a2b ldrb w9, [x9, #0xa2b]
+   208d38 +a2a ldrb w9, [x9, #0xa2a]
+   208d58 +a14 ldrb w8, [x8, #0xa14]
+   208da8 +a15 ldrb w8, [x8, #0xa15]
+FUNC 208e00 refs=5
+   208e1c +a2b ldrb w9, [x9, #0xa2b]
+   208e38 +a0c ldrb w8, [x8, #0xa0c]
+   208e4c +a14 ldrb w8, [x8, #0xa14]
+   208e90 +a0d ldrb w8, [x8, #0xa0d]
+   208ea4 +a15 ldrb w8, [x8, #0xa15]
+FUNC 209010 refs=8
+   20902c +a2b ldrb w9, [x9, #0xa2b]
+   20904c +a0c ldrb w8, [x8, #0xa0c]
+   209058 +a05 ldrb w8, [x8, #0xa05]
+   209068 +a0d ldrb w8, [x8, #0xa0d]
+   209074 +a06 ldrb w8, [x8, #0xa06]
+   2090f4 +a2a ldrb w8, [x8, #0xa2a]
+   209168 +a14 ldrb w8, [x8, #0xa14]
+   2091ac +a15 ldrb w8, [x8, #0xa15]
+FUNC 209b50 refs=1
+   209bcc +a09 ldrb w12, [x12, #0xa09]
+FUNC 20c380 refs=1
+   20cc40 +a2b ldrb w9, [x9, #0xa2b]
+FUNC 20cc58 refs=7
+   20cd04 +a2a ldrb w8, [x8, #0xa2a]
+   20cd30 +a0c ldrb w8, [x8, #0xa0c]
+   20cd3c +a05 ldrb w8, [x8, #0xa05]
+   20cd4c +a0d ldrb w8, [x8, #0xa0d]
+   20cd58 +a06 ldrb w8, [x8, #0xa06]
+   20cdd8 +a14 ldrb w8, [x8, #0xa14]
+   20ce28 +a15 ldrb w8, [x8, #0xa15]
+FUNC 222e70 refs=8
+   223740 +a0c ldrb w8, [x8, #0xa0c]
+   22374c +a05 ldrb w8, [x8, #0xa05]
+   22375c +a0d ldrb w8, [x8, #0xa0d]
+   223768 +a06 ldrb w8, [x8, #0xa06]
+   2237e0 +a2b ldrb w9, [x9, #0xa2b]
+   2237f4 +a2a ldrb w9, [x9, #0xa2a]
+   223c8c +a14 ldrb w8, [x8, #0xa14]
+   223cd0 +a15 ldrb w8, [x8, #0xa15]
+FUNC 22a630 refs=12
+   22b4a8 +a0c ldrb w8, [x8, #0xa0c]
+   22b4b4 +a05 ldrb w8, [x8, #0xa05]
+   22b4c4 +a0d ldrb w8, [x8, #0xa0d]
+   22b4d0 +a06 ldrb w8, [x8, #0xa06]
+   22b500 +a14 ldrb w8, [x8, #0xa14]
+   22b544 +a15 ldrb w8, [x8, #0xa15]
+   22b59c +a0c ldrb w8, [x8, #0xa0c]
+   22b5a8 +a05 ldrb w8, [x8, #0xa05]
+   22b5b4 +a14 ldrb w8, [x8, #0xa14]
+   22b5ec +a0d ldrb w8, [x8, #0xa0d]
+   22b5f8 +a06 ldrb w8, [x8, #0xa06]
+   22b604 +a15 ldrb w8, [x8, #0xa15]
+FUNC 2331d0 refs=2
+   2331e0 +964 ldr w8, [x8, #0x964]
+   233234 +968 ldr w8, [x8, #0x968]
+FUNC 23aab0 refs=1
+   23e79c +a2b ldrb w8, [x8, #0xa2b]
+FUNC 23f5e0 refs=18
+   23ffd0 +a2b ldrb w8, [x8, #0xa2b]
+   23fff0 +a28 ldrb w8, [x8, #0xa28]
+   240098 +960 ldr w1, [x8, #0x960]
+   241b78 +a08 ldrb w8, [x8, #0xa08]
+   241d24 +a28 ldrb w8, [x8, #0xa28]
+   241d80 +a04 ldrb w8, [x8, #0xa04]
+   241d90 +a06 ldrb w8, [x8, #0xa06]
+   241dc8 +a05 ldrb w8, [x8, #0xa05]
+   241de0 +a1a ldrb w8, [x8, #0xa1a]
+   241df4 +a05 ldrb w8, [x8, #0xa05]
+   241e08 +a1a ldrb w8, [x8, #0xa1a]
+   241e18 +a05 ldrb w8, [x8, #0xa05]
+   241e24 +a1a ldrb w8, [x8, #0xa1a]
+   241e38 +a1a ldrb w8, [x8, #0xa1a]
+   241eb8 +a09 ldrb w10, [x13, #0xa09]
+   241fe4 +a26 ldrb w8, [x8, #0xa26]
+   242000 +a25 ldrb w8, [x8, #0xa25]
+   242100 +a09 ldrb w8, [x8, #0xa09]
+FUNC 2452b0 refs=3
+   2452bc +95c ldrb w10, [x8, #0x95c]
+   2452e0 +95d ldrb w11, [x10, #0x95d]
+   245320 +95d ldrb w9, [x8, #0x95d]
+FUNC 245740 refs=1
+   245770 +960 ldr w0, [x8, #0x960]
+FUNC 245980 refs=6
+   2459b0 +960 ldr w0, [x8, #0x960]
+   2459c4 +960 ldr w0, [x8, #0x960]
+   2459d4 +964 ldr w0, [x8, #0x964]
+   2459e4 +968 ldr w0, [x8, #0x968]
+   2459f4 +972 ldrb w0, [x8, #0x972]
+   245a04 +973 ldrb w0, [x8, #0x973]
+FUNC 2598a0 refs=5
+   259db4 +a28 ldrb w8, [x8, #0xa28]
+   259f58 +964 ldr w8, [x8, #0x964]
+   25a06c +964 ldr w8, [x8, #0x964]
+   25a17c +964 ldr w10, [x10, #0x964]
+   25a448 +964 ldr w8, [x8, #0x964]
+FUNC 267670 refs=1
+   2678c4 +964 ldr w8, [x8, #0x964]
+FUNC 270110 refs=1
+   270114 +964 ldr w21, [x8, #0x964]
+FUNC 2701e0 refs=1
+   2701e8 +960 ldr w19, [x8, #0x960]
+FUNC 272600 refs=1
+   272608 +960 ldr w19, [x8, #0x960]
+FUNC 275df0 refs=1
+   275e54 +960 ldr w22, [x9, #0x960]
+FUNC 278ad0 refs=1
+   27c50c +964 ldr w19, [x8, #0x964]
+FUNC 27e2b0 refs=1
+   27e2b8 +964 ldrb w9, [x9, #0x964]
+FUNC 27e600 refs=1
+   27e60c +964 ldr w10, [x10, #0x964]
+FUNC 27ea10 refs=1
+   27ea18 +964 ldr w8, [x8, #0x964]
+FUNC 27f490 refs=1
+   27f490 +964 ldrb w8, [x8, #0x964]
+FUNC 282cc0 refs=1
+   2837a4 +960 ldr w8, [x8, #0x960]
+FUNC 283da0 refs=1
+   284000 +964 ldrb w9, [x10, #0x964]
+FUNC 294e30 refs=1
+   294ed0 +964 ldrb w9, [x9, #0x964]
+FUNC 299950 refs=1
+   29a428 +964 ldr w8, [x8, #0x964]
+FUNC 29ebf0 refs=1
+   29ebf0 +964 ldrb w8, [x8, #0x964]
+FUNC 2ab730 refs=1
+   2ab7d0 +964 ldr w9, [x9, #0x964]
+FUNC 2b6800 refs=1
+   2b68a0 +964 ldrb w9, [x9, #0x964]
+FUNC 2c7600 refs=1
+   2c7600 +964 ldrb w8, [x8, #0x964]
+FUNC 2cb080 refs=1
+   2cb120 +964 ldr w9, [x9, #0x964]
+FUNC 2e6010 refs=2
+   2e69bc +964 ldr w8, [x8, #0x964]
+   2e7a44 +964 ldr w8, [x8, #0x964]
+FUNC 321630 refs=1
+   322144 +964 ldr w9, [x9, #0x964]
+FUNC 3229d0 refs=5
+   322c1c +964 ldr w9, [x9, #0x964]
+   322e14 +964 ldr w8, [x8, #0x964]
+   322e8c +968 ldr w9, [x8, #0x968]
+   32354c +964 ldr w9, [x9, #0x964]
+   323aac +964 ldr w19, [x9, #0x964]
+FUNC 327100 refs=1
+   3290f0 +964 ldr w8, [x8, #0x964]
